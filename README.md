@@ -10,12 +10,13 @@
 ## English
 
 ### 1. Overview
-**EVA Store** is a commerce-operations mobile application within the EVA healthcare ecosystem. It is intended for authorized store staff to manage product catalogs, inventory, order lifecycles, store settings, static content, and operational notifications.
+**EVA Store** is a commerce-operations mobile application within the EVA healthcare ecosystem. It is intended for authorized store staff to manage product catalogs, inventory, order lifecycles, wallet balances and transaction records, store settings, static content, and operational notifications.
 
 ### 2. Information We Collect
 Depending on how you use the app, we may collect:
-- **Account & Authentication Information:** Phone number or login credentials used to authenticate store staff accounts.
+- **Account & Authentication Information:** Name, phone number, or login credentials used to authenticate and identify store staff accounts.
 - **Store, Product & Order Data:** Information you enter or manage regarding products, inventory, pricing, orders, and store settings.
+- **Financial, Wallet & Bank Account Information:** Wallet balance, transaction history, and payout/bank account details (such as bank name, account holder name, account number, or IBAN) submitted or viewed for store financial management.
 - **Location Information:** Store location (coordinates or address) provided by the store to display its location, manage delivery or service areas, and support order fulfillment.
 - **Push Notifications:** Device notification tokens to deliver operational updates about orders and store activity.
 - **Photos & Media (if applicable):** Images you choose to upload for products or store profiles.
@@ -24,6 +25,7 @@ Depending on how you use the app, we may collect:
 We use the collected information to:
 - Authenticate your account and provide access to store management features.
 - Manage product catalogs, inventory, and order lifecycles.
+- Display wallet balances, transaction logs, and manage store financial/payout details.
 - Display your store's location and manage service or delivery coverage accurately.
 - Send operational notifications and maintain app reliability and security.
 
@@ -50,12 +52,13 @@ We may update this Privacy Policy from time to time. Updates will be posted on t
 ## العربية
 
 ### 1. نظرة عامة
-تطبيق **EVA Store (متجر إيفا)** هو تطبيق لإدارة العمليات التجارية ضمن منظومة إيفا الصحية. يتيح لفريق المتجر المعتمد إدارة كتالوج المنتجات والمخزون، ومتابعة دورة حياة الطلبات، وإدارة إعدادات المتجر والمحتوى التعريفي، واستقبال الإشعارات التشغيلية.
+تطبيق **EVA Store (متجر إيفا)** هو تطبيق لإدارة العمليات التجارية ضمن منظومة إيفا الصحية. يتيح لفريق المتجر المعتمد إدارة كتالوج المنتجات والمخزون، ومتابعة دورة حياة الطلبات، ومراجعة رصيد المحفظة وسجل المعاملات، وإدارة إعدادات المتجر والمحتوى التعريفي، واستقبال الإشعارات التشغيلية.
 
 ### 2. المعلومات التي نجمعها
 حسب استخدامك للتطبيق، قد نقوم بجمع:
-- **بيانات الحساب وتسجيل الدخول:** رقم الهاتف أو بيانات الدخول المستخدمة للتحقق من حسابات فريق المتجر.
+- **بيانات الحساب وتسجيل الدخول:** الاسم، رقم الهاتف، أو بيانات الدخول المستخدمة للتحقق من حسابات فريق المتجر.
 - **بيانات المتجر والمنتجات والطلبات:** البيانات التي تدخلها أو تديرها بخصوص المنتجات والمخزون والأسعار والطلبات وإعدادات المتجر.
+- **البيانات المالية والمحفظة والحساب البنكي:** رصيد المحفظة، وسجل المعاملات، وبيانات الحساب البنكي/التحصيل (مثل اسم البنك، اسم صاحب الحساب، رقم الحساب، أو رقم الـ IBAN) التي يتم إدخالها أو عرضها لإدارة الأمور المالية للمتجر.
 - **بيانات الموقع الجغرافي:** موقع المتجر (الإحداثيات أو العنوان) الذي يحدده المتجر لعرض موقعه وإدارة نطاق الخدمة أو التوصيل ودعم تنفيذ الطلبات.
 - **الإشعارات (Push Notifications):** مُعرّف الجهاز الخاص بالإشعارات لإرسال تحديثات الطلبات والنشاط التشغيلي.
 - **الصور والوسائط (إن وجدت):** الصور التي تختار رفعها للمنتجات أو ملف المتجر.
@@ -64,6 +67,7 @@ We may update this Privacy Policy from time to time. Updates will be posted on t
 نستخدم المعلومات التي نجمعها من أجل:
 - التحقق من هويتك وإتاحة الدخول إلى أدوات إدارة المتجر.
 - إدارة كتالوج المنتجات والمخزون ودورة حياة الطلبات.
+- عرض رصيد المحفظة وسجل المعاملات وإدارة البيانات المالية للمتجر.
 - عرض موقع المتجر وتحديد نطاق الخدمة أو التوصيل بدقة.
 - إرسال الإشعارات التشغيلية والحفاظ على أمان واستقرار التطبيق.
 
